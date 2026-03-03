@@ -43,3 +43,9 @@ app.*.map.json
 /android/app/debug
 /android/app/profile
 /android/app/release
+
+# LECTURE
+QR_BARCODE_1H_SCRIPT_INTERMEDIATE.md
+QR_BARCODE_1H_SCRIPT_BEGINNER.md
+QR_BARCODE_1H_LECTURE.md
+QR_BARCODE_1H_LECTURE_SCRIPT.md
